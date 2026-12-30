@@ -94,6 +94,7 @@ class _OrderStatusScreenState extends State<OrderStatusScreen> {
     final isPreparing = order.isPreparing;
     final isReadyPickup = order.isReadyPickup;
     final isRented = order.isRented;
+    final isActive = order.isActive && order.id != 'EMPTY';
 
     return Scaffold(
       backgroundColor: AppColors.background,

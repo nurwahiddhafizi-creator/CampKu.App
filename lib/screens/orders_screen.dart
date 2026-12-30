@@ -531,7 +531,7 @@ class _OrdersScreenState extends State<OrdersScreen>
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         itemCount: filters.length,
-        separatorBuilder: (_, __) => const SizedBox(width: 8),
+        separatorBuilder: (_, _) => const SizedBox(width: 8),
         itemBuilder: (context, idx) {
           final filter = filters[idx];
           final isSelected = _selectedStatusFilter == filter;

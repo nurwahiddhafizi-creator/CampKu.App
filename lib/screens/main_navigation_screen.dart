@@ -4,7 +4,6 @@ import '../models/camp_models.dart';
 import '../theme/app_colors.dart';
 import 'dashboard_screen.dart';
 import 'orders_screen.dart';
-import 'tools_screen.dart';
 import 'account_screen.dart';
 import 'mitra/mitra_scan_screen.dart';
 import 'order_status_screen.dart';
@@ -59,7 +58,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
     return ValueListenableBuilder<int>(
       valueListenable: DummyData.ordersNotifier,
-      builder: (context, _, __) {
+      builder: (context, _, _) {
         final List<Widget> pages = [
           DashboardScreen(onNavigateToTab: (idx) => _onTabSelected(idx)),
           OrdersScreen(initialTabIndex: _orderTabIndex),

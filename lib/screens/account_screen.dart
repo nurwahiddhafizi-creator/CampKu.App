@@ -14,7 +14,7 @@ class AccountScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ValueListenableBuilder<int>(
       valueListenable: DummyData.ordersNotifier,
-      builder: (context, _, __) {
+      builder: (context, _, _) {
         final isMitra = UserSession.isPartner;
 
         return Scaffold(
